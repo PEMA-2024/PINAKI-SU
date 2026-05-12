@@ -1,0 +1,195 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    color:white;
+    background:black;
+}
+
+/* HEADER */
+
+header{
+    position:sticky;
+    top:0;
+    background:rgba(0,0,0,0.7);
+    padding:15px;
+    text-align:center;
+    z-index:1000;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:cyan;
+}
+
+/* HOME PAGE */
+
+.home{
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.slider{
+    position:absolute;
+    width:100%;
+    height:100%;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    transition:1s;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+.home-content{
+    position:relative;
+    z-index:1;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:rgba(0,0,0,0.5);
+}
+
+.home-content h2{
+    font-size:50px;
+}
+
+.home-content p{
+    margin:20px;
+    font-size:25px;
+}
+
+button{
+    padding:15px 35px;
+    border:none;
+    border-radius:10px;
+    background:orange;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.5s;
+}
+
+button:hover{
+    background:red;
+    transform:scale(1.1);
+}
+
+/* PAGE STYLE */
+
+.page{
+    min-height:100vh;
+    padding:100px 20px;
+    text-align:center;
+    background:url('img/home2.jpg');
+    background-size:cover;
+    background-position:center;
+    animation:borderGlow 4s infinite;
+    border:3px solid white;
+}
+
+@keyframes borderGlow{
+
+0%{
+box-shadow:0 0 10px cyan;
+}
+
+50%{
+box-shadow:0 0 30px pink;
+}
+
+100%{
+box-shadow:0 0 10px cyan;
+}
+
+}
+
+.page h2{
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+.page p{
+    font-size:22px;
+    line-height:1.8;
+    max-width:900px;
+    margin:auto;
+}
+
+/* GALLERY */
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.gallery img{
+    width:300px;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:0.5s;
+}
+
+.gallery img:hover{
+    transform:scale(1.08);
+}
+
+/* FORM */
+
+form{
+    width:350px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+form input{
+    margin:12px 0;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+}
+
+iframe{
+    width:90%;
+    height:400px;
+    margin-top:30px;
+    border:none;
+    border-radius:15px;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+}
